@@ -142,3 +142,4 @@ Found a bug, a better explanation, or want to add a resource? Contributions are 
 *Learning in public, one model at a time.* 🚀
 
 </div>
+I hope you star this repository ....................................................................................................................................................................
